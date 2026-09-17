@@ -1,0 +1,63 @@
+= Welcome to the Markify Wiki 🚀 =
+
+Welcome to the official documentation and knowledge base for '''Markify'''—the zero-install, zero-build modern documentation engine for developers.
+
+----
+
+== Quick Links 🔗 ==
+
+* 📦 '''Download Latest Release:''' [https://github.com/Markify-tools/home/releases Markify Releases]
+* 🌐 '''Live Website:''' [https://github.com/Markify-tools/home Markify Home Page]
+* 📜 '''License:''' [https://creativecommons.org/licenses/by-nc-sa/4.0/ CC-BY-NC-SA 4.0 International]
+
+----
+
+== What is Markify? ==
+
+Markify is a lightweight client-side documentation generator designed to convert plain Markdown files directly into a modern, fully interactive Single Page Application (SPA) inside the browser.
+
+Unlike traditional static site generators, Markify requires '''no Node.js, no npm dependencies, and no build compilation steps'''.
+
+----
+
+== Core Features ✨ ==
+
+* ⚡ '''Zero Setup & Zero Build:''' Works straight out of the box with just a single <code>index.html</code> file.
+* 🎨 '''Glassmorphism UI:''' Built-in modern glassmorphic layout with Light and Dark mode support.
+* 🔍 '''Instant Full-Text Search:''' Integrated client-side search powered by FlexSearch (<code>Ctrl + K</code>).
+* 📌 '''Floating ToC:''' Dynamic Table of Contents generated automatically from headings.
+* 💻 '''Code Snippets:''' Syntax highlighting via Prism.js with one-click code copy buttons.
+* 📁 '''Dynamic Sidebar:''' Auto-generated navigation menu built directly from your <code>_sidebar.md</code> file.
+
+----
+
+== Getting Started in 3 Steps ==
+
+=== Step 1: File Structure ===
+Set up your workspace with the following basic files:
+
+<pre>
+my-docs/
+├── index.html
+├── _sidebar.md
+└── README.md
+</pre>
+
+=== Step 2: Define Navigation (_sidebar.md) ===
+Add your page structure using standard Markdown links:
+
+<pre>
+* **Getting Started**
+  * [Home](README)
+  * [Quick Start](quickstart)
+  * [Configuration](configuration)
+</pre>
+
+=== Step 3: Run Local Server ===
+Because Markify uses client-side <code>fetch()</code>, open your project using any local HTTP server (such as VS Code '''Live Server''' or <code>python3 -m http.server 8000</code>).
+
+----
+
+== License & Attribution ==
+
+Markify is shared under the '''Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA 4.0)''' license. Feel free to adapt and share for non-commercial projects.
